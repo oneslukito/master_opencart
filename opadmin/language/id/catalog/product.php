@@ -1,0 +1,137 @@
+<?php
+// Heading
+$_['heading_title']              = 'Produk';
+
+// Text
+$_['text_success']               = 'Berhasil: Anda telah mengubah produk!';
+$_['text_variant']               = 'Perhatian: Karena ini adalah produk varian, Anda harus menimpa data <a href="%s" target="_blank" class="alert-link">produk induk</a>. Jika tidak, data akan diganti dengan data <a href="%s" target="_blank" class="alert-link">produk induk</a> saat disimpan.';
+$_['text_list']                  = 'Daftar Produk';
+$_['text_add']                   = 'Tambah Produk';
+$_['text_edit']                  = 'Ubah Produk';
+$_['text_variant_add']           = 'Tambah Varian';
+$_['text_model']                 = 'Model';
+$_['text_price']                 = 'Harga';
+$_['text_stock']                 = 'Stok';
+$_['text_specification']         = 'Spesifikasi';
+$_['text_filter']                = 'Filter';
+$_['text_default']               = 'Default';
+$_['text_keyword']               = 'Jangan gunakan spasi, ganti spasi dengan tanda - dan pastikan SEO URL bersifat unik secara global.';
+$_['text_option_add']            = 'Tambah Opsi';
+$_['text_option_value']          = 'Nilai Opsi';
+$_['text_select']                = 'Select';
+$_['text_radio']                 = 'Radio';
+$_['text_checkbox']              = 'Checkbox';
+$_['text_input']                 = 'Input';
+$_['text_text']                  = 'Teks';
+$_['text_textarea']              = 'Textarea';
+$_['text_file']                  = 'File';
+$_['text_date']                  = 'Tanggal';
+$_['text_datetime']              = 'Tanggal &amp; Waktu';
+$_['text_time']                  = 'Waktu';
+$_['text_fixed']                 = 'Jumlah Tetap';
+$_['text_subtract']              = 'Kurangi';
+$_['text_percentage']            = 'Persentase';
+$_['text_image']                 = 'Gambar';
+$_['text_image_additional']      = 'Gambar Tambahan';
+$_['text_reward']                = 'Poin Pembelian';
+$_['text_points']                = 'Poin Hadiah';
+$_['text_from']                  = 'Dari';
+$_['text_to']                    = 'Ke';
+$_['text_subscription_trial']    = '%s setiap %d %s(s) untuk %d pembayaran kemudian ';
+$_['text_subscription_duration'] = '%s setiap %d %s(s) untuk %d pembayaran';
+$_['text_subscription_cancel']   = '%s setiap %d %s(s) hingga dibatalkan';
+$_['text_day']                   = 'hari';
+$_['text_week']                  = 'minggu';
+$_['text_semi_month']            = 'setengah bulan';
+$_['text_month']                 = 'bulan';
+$_['text_year']                  = 'tahun';
+$_['text_report']                = 'Laporan';
+
+// Column
+$_['column_name']                = 'Nama Produk';
+$_['column_model']               = 'Model';
+$_['column_image']               = 'Gambar';
+$_['column_price']               = 'Harga';
+$_['column_quantity']            = 'Kuantitas';
+$_['column_status']              = 'Status';
+$_['column_ip']                  = 'IP';
+$_['column_store']               = 'Toko';
+$_['column_country']             = 'Negara';
+$_['column_date_added']          = 'Tanggal Ditambahkan';
+$_['column_action']              = 'Aksi';
+
+// Entry
+$_['entry_name']                 = 'Nama Produk';
+$_['entry_description']          = 'Deskripsi';
+$_['entry_meta_title']           = 'Judul Meta Tag';
+$_['entry_meta_keyword']         = 'Kata Kunci Meta Tag';
+$_['entry_meta_description']     = 'Deskripsi Meta Tag';
+$_['entry_store']                = 'Toko';
+$_['entry_keyword']              = 'Kata Kunci';
+$_['entry_model']                = 'Model';
+$_['entry_product_code']         = 'Kode Produk';
+$_['entry_location']             = 'Lokasi';
+$_['entry_shipping']             = 'Perlu Pengiriman';
+$_['entry_manufacturer']         = 'Produsen';
+$_['entry_date_available']       = 'Tanggal Tersedia';
+$_['entry_quantity']             = 'Kuantitas';
+$_['entry_minimum']              = 'Kuantitas Minimum';
+$_['entry_stock_status']         = 'Status Habis Stok';
+$_['entry_price']                = 'Harga';
+$_['entry_trial_price']          = 'Harga Trial';
+$_['entry_tax_class']            = 'Kelas Pajak';
+$_['entry_points']               = 'Poin';
+$_['entry_subtract']             = 'Kurangi Stok';
+$_['entry_weight_class']         = 'Kelas Berat';
+$_['entry_weight']               = 'Berat';
+$_['entry_dimension']            = 'Dimensi (P x L x T)';
+$_['entry_length_class']         = 'Kelas Panjang';
+$_['entry_length']               = 'Panjang';
+$_['entry_width']                = 'Lebar';
+$_['entry_height']               = 'Tinggi';
+$_['entry_option']               = 'Opsi';
+$_['entry_option_value']         = 'Nilai Opsi';
+$_['entry_customer_group']       = 'Grup Pelanggan';
+$_['entry_special']              = 'Diskon';
+$_['entry_type']                 = 'Tipe';
+$_['entry_date_start']           = 'Tanggal Mulai';
+$_['entry_date_end']             = 'Tanggal Selesai';
+$_['entry_priority']             = 'Prioritas';
+$_['entry_attribute']            = 'Atribut';
+$_['entry_attribute_group']      = 'Grup Atribut';
+$_['entry_image']                = 'Gambar';
+$_['entry_text']                 = 'Teks';
+$_['entry_required']             = 'Wajib';
+$_['entry_status']               = 'Status';
+$_['entry_sort_order']           = 'Urutan Sortir';
+$_['entry_category']             = 'Kategori';
+$_['entry_filter']               = 'Filter';
+$_['entry_download']             = 'Download';
+$_['entry_related']              = 'Produk Terkait';
+$_['entry_tag']                  = 'Tag Produk';
+$_['entry_reward']               = 'Poin Hadiah';
+$_['entry_layout']               = 'Override Layout';
+$_['entry_subscription']         = 'Paket Langganan';
+
+// Help
+$_['help_tag']                   = 'Pisahkan dengan koma';
+$_['help_minimum']               = 'Paksa jumlah minimum pemesanan';
+$_['help_stock_status']          = 'Status yang ditampilkan ketika produk habis stok';
+$_['help_manufacturer']          = '(Otomatis melengkapi)';
+$_['help_category']              = '(Otomatis melengkapi)';
+$_['help_filter']                = '(Otomatis melengkapi)';
+$_['help_download']              = '(Otomatis melengkapi)';
+$_['help_related']               = '(Otomatis melengkapi)';
+$_['help_option']                = '(Otomatis melengkapi)';
+$_['help_points']                = 'Jumlah poin yang diperlukan untuk membeli item ini. Jika tidak ingin produk dapat dibeli dengan poin, biarkan 0.';
+
+// Error
+$_['error_warning']              = 'Peringatan: Silakan periksa formulir dengan cermat untuk melihat kesalahan!';
+$_['error_permission']           = 'Peringatan: Anda tidak memiliki izin untuk mengubah produk!';
+$_['error_name']                 = 'Nama Produk harus lebih dari 1 dan kurang dari 255 karakter!';
+$_['error_meta_title']           = 'Judul Meta harus lebih dari 1 dan kurang dari 255 karakter!';
+$_['error_model']                = 'Model Produk harus lebih dari 1 dan kurang dari 64 karakter!';
+$_['error_keyword']              = 'SEO URL harus antara 1 hingga 64 karakter!';
+$_['error_keyword_exists']       = 'SEO URL harus unik!';
+$_['error_keyword_character']    = 'Kata kunci hanya boleh menggunakan karakter a-z, 0-9, - dan _!';
+$_['error_required']             = '%s wajib diisi!';

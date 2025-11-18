@@ -1,0 +1,35 @@
+<?php
+// Text
+$_['text_subject']               = '%s - Pesanan %s';
+$_['text_greeting']              = 'Terima kasih atas minat Anda pada produk %s. Pesanan Anda telah diterima dan akan diproses setelah pembayaran dikonfirmasi.';
+$_['text_link']                  = 'Untuk melihat pesanan Anda, klik tautan di bawah ini:';
+$_['text_order_detail']          = 'Detail Pesanan';
+$_['text_instruction']           = 'Instruksi';
+$_['text_order_id']              = 'ID Pesanan:';
+$_['text_date_added']            = 'Tanggal Ditambahkan:';
+$_['text_order_status']          = 'Status Pesanan:';
+$_['text_payment_method']        = 'Metode Pembayaran:';
+$_['text_shipping_method']       = 'Metode Pengiriman:';
+$_['text_email']                 = 'E-mail:';
+$_['text_telephone']             = 'Telepon:';
+$_['text_ip']                    = 'Alamat IP:';
+$_['text_payment_address']       = 'Alamat Pembayaran';
+$_['text_shipping_address']      = 'Alamat Pengiriman';
+$_['text_products']              = 'Produk';
+$_['text_product']               = 'Produk';
+$_['text_model']                 = 'Model';
+$_['text_quantity']              = 'Kuantitas';
+$_['text_price']                 = 'Harga';
+$_['text_order_total']           = 'Total Pesanan';
+$_['text_total']                 = 'Total';
+$_['text_subscription']          = 'Langganan';
+$_['text_subscription_duration'] = '%s setiap %d %s untuk %d pembayaran';
+$_['text_subscription_cancel']   = '%s setiap %d %s sampai dibatalkan';
+$_['text_day']                   = 'hari';
+$_['text_week']                  = 'minggu';
+$_['text_semi_month']            = 'setengah bulan';
+$_['text_month']                 = 'bulan';
+$_['text_year']                  = 'tahun';
+$_['text_download']              = 'Setelah pembayaran Anda dikonfirmasi, Anda dapat klik tautan di bawah untuk mengakses produk yang dapat diunduh:';
+$_['text_comment']               = 'Komentar untuk pesanan Anda adalah:';
+$_['text_footer']                = 'Silakan balas email ini jika Anda memiliki pertanyaan.';

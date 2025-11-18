@@ -1,0 +1,137 @@
+<?php
+// Heading
+$_['heading_title']                    = 'Toko';
+
+// Text
+$_['text_settings']                    = 'Pengaturan';
+$_['text_success']                     = 'Sukses: Anda telah mengubah Toko!';
+$_['text_list']                        = 'Daftar Toko';
+$_['text_add']                         = 'Tambah Toko';
+$_['text_edit']                        = 'Ubah Toko';
+$_['text_site']                        = 'Detail Situs';
+$_['text_meta']                        = 'Meta Tag';
+$_['text_items']                       = 'Item';
+$_['text_shipping']                    = 'Alamat Pengiriman';
+$_['text_payment']                     = 'Alamat Pembayaran';
+$_['text_product']                     = 'Produk';
+$_['text_legal']                       = 'Hukum';
+$_['text_tax']                         = 'Pajak';
+$_['text_account']                     = 'Akun';
+$_['text_checkout']                    = 'Checkout';
+$_['text_stock']                       = 'Stok';
+$_['text_image']                       = 'Ukuran Gambar';
+$_['text_region']                      = 'Wilayah';
+$_['text_language']                    = 'Bahasa';
+$_['text_currency']                    = 'Mata Uang';
+
+// Column
+$_['column_name']                      = 'Nama Toko';
+$_['column_url']                       = 'URL Toko';
+$_['column_action']                    = 'Aksi';
+
+// Entry
+$_['entry_url']                        = 'URL Toko';
+$_['entry_meta_title']                 = 'Judul Meta';
+$_['entry_meta_description']           = 'Deskripsi Meta';
+$_['entry_meta_keyword']               = 'Kata Kunci Meta';
+$_['entry_layout']                     = 'Tata Letak Default';
+$_['entry_theme']                      = 'Tema';
+$_['entry_name']                       = 'Nama Toko';
+$_['entry_owner']                      = 'Pemilik Toko';
+$_['entry_address']                    = 'Alamat';
+$_['entry_geocode']                    = 'Geocode';
+$_['entry_email']                      = 'E-Mail';
+$_['entry_telephone']                  = 'Telepon';
+$_['entry_image']                      = 'Gambar';
+$_['entry_open']                       = 'Jam Buka';
+$_['entry_comment']                    = 'Komentar';
+$_['entry_location']                   = 'Lokasi Toko';
+$_['entry_country']                    = 'Negara';
+$_['entry_zone']                       = 'Wilayah / Provinsi';
+$_['entry_language']                   = 'Bahasa';
+$_['entry_currency']                   = 'Mata Uang';
+$_['entry_product_description_length'] = 'Batas Deskripsi Daftar';
+$_['entry_pagination']                 = 'Item Default Per Halaman';
+$_['entry_product_count']              = 'Jumlah Produk Kategori';
+$_['entry_cookie']                     = 'Kebijakan Cookie';
+$_['entry_gdpr']                       = 'Kebijakan GDPR';
+$_['entry_tax']                        = 'Tampilkan Harga Dengan Pajak';
+$_['entry_tax_default']                = 'Gunakan Alamat Pajak Toko';
+$_['entry_tax_customer']               = 'Gunakan Alamat Pajak Pelanggan';
+$_['entry_customer_group']             = 'Grup Pelanggan';
+$_['entry_customer_group_display']     = 'Grup Pelanggan';
+$_['entry_customer_price']             = 'Tampilkan Harga Saat Login';
+$_['entry_account']                    = 'Syarat Akun';
+$_['entry_cart_weight']                = 'Tampilkan Berat di Halaman Keranjang';
+$_['entry_checkout_guest']             = 'Checkout Tamu';
+$_['entry_checkout']                   = 'Syarat Checkout';
+$_['entry_stock_display']              = 'Tampilkan Stok';
+$_['entry_stock_checkout']             = 'Checkout Stok';
+$_['entry_logo']                       = 'Logo Toko';
+$_['entry_icon']                       = 'Ikon';
+$_['entry_image_category']             = 'Ukuran Gambar Kategori (P x T)';
+$_['entry_image_thumb']                = 'Ukuran Gambar Thumbnail Produk (P x T)';
+$_['entry_image_popup']                = 'Ukuran Gambar Popup Produk (P x T)';
+$_['entry_image_product']              = 'Ukuran Daftar Gambar Produk (P x T)';
+$_['entry_image_additional']           = 'Ukuran Gambar Produk Tambahan (P x T)';
+$_['entry_image_related']              = 'Ukuran Gambar Produk Terkait (P x T)';
+$_['entry_image_article']              = 'Ukuran Gambar Artikel (P x T)';
+$_['entry_image_topic']                = 'Ukuran Gambar Topik (P x T)';
+$_['entry_image_compare']              = 'Ukuran Gambar Bandingkan (P x T)';
+$_['entry_image_wishlist']             = 'Ukuran Gambar Daftar Keinginan (P x T)';
+$_['entry_image_cart']                 = 'Ukuran Gambar Keranjang (P x T)';
+$_['entry_image_location']             = 'Ukuran Gambar Toko (P x T)';
+$_['entry_width']                      = 'Lebar';
+$_['entry_height']                     = 'Tinggi';
+
+// Help
+$_['help_url']                         = 'Masukkan URL lengkap toko Anda. Pastikan menambahkan \'/\' di akhir. Contoh: http://www.domainanda.com/path/<br/><br/>Jangan menggunakan direktori untuk membuat toko baru. Selalu gunakan domain atau subdomain lain yang diarahkan ke hosting Anda.';
+$_['help_icon']                        = 'Ikon harus berupa PNG berukuran 16px x 16px.';
+$_['help_geocode']                     = 'Masukkan geocode lokasi toko secara manual.';
+$_['help_open']                        = 'Isi jam buka toko Anda.';
+$_['help_comment']                     = 'Bidang ini untuk catatan khusus kepada pelanggan, misal Toko tidak menerima cek.';
+$_['help_location']                    = 'Lokasi toko yang berbeda yang ingin ditampilkan di formulir hubungi kami.';
+$_['help_currency']                    = 'Ganti mata uang default. Bersihkan cache browser Anda untuk melihat perubahan dan reset cookie yang ada.';
+$_['help_pagination']                  = 'Menentukan berapa banyak item katalog yang ditampilkan per halaman (produk, kategori, dll)';
+$_['help_product_description_length']  = 'Dalam tampilan daftar, batas karakter deskripsi singkat (kategori, spesial, dll)';
+$_['help_cookie']                      = 'Tampilkan kebijakan Cookie sesuai hukum Uni Eropa.';
+$_['help_gdpr']                        = 'Aktifkan fitur GDPR seperti pelanggan dapat meminta penghapusan akun.';
+$_['help_tax_default']                 = 'Gunakan alamat toko untuk menghitung pajak jika pelanggan belum login. Bisa juga digunakan untuk alamat pengiriman atau pembayaran pelanggan.';
+$_['help_tax_customer']                = 'Gunakan alamat default pelanggan saat login untuk menghitung pajak. Bisa digunakan untuk alamat pengiriman atau pembayaran pelanggan.';
+$_['help_customer_group']              = 'Grup pelanggan default.';
+$_['help_customer_group_display']      = 'Tampilkan grup pelanggan yang bisa dipilih oleh pelanggan baru seperti grosir dan bisnis saat mendaftar.';
+$_['help_customer_price']              = 'Hanya tampilkan harga saat pelanggan sudah login.';
+$_['help_account']                     = 'Memaksa orang menyetujui syarat sebelum membuat akun.';
+$_['help_checkout_guest']              = 'Izinkan pelanggan checkout tanpa membuat akun. Tidak berlaku jika ada produk yang dapat diunduh di keranjang.';
+$_['help_checkout']                    = 'Memaksa orang menyetujui syarat sebelum checkout.';
+$_['help_stock_display']               = 'Tampilkan jumlah stok pada halaman produk.';
+$_['help_stock_checkout']              = 'Izinkan pelanggan tetap checkout jika produk yang dipesan habis.';
+$_['help_product_count']               = 'Tampilkan jumlah produk di subkategori pada menu header kategori. Peringatan: ini bisa menurunkan performa untuk toko dengan banyak subkategori!';
+
+// Error
+$_['error_warning']                    = 'Peringatan: Silakan periksa form dengan cermat untuk kesalahan!';
+$_['error_permission']                 = 'Peringatan: Anda tidak memiliki izin untuk mengubah toko!';
+$_['error_url']                        = 'URL Toko wajib diisi!';
+$_['error_meta_title']                 = 'Judul harus antara 3 hingga 32 karakter!';
+$_['error_name']                       = 'Nama Toko harus antara 3 hingga 32 karakter!';
+$_['error_owner']                      = 'Pemilik Toko harus antara 3 hingga 64 karakter!';
+$_['error_address']                    = 'Alamat Toko harus antara 10 hingga 256 karakter!';
+$_['error_email']                      = 'Alamat E-Mail tampaknya tidak valid!';
+$_['error_product_description_length'] = 'Panjang deskripsi produk wajib diisi!';
+$_['error_pagination']                 = 'Paginasi wajib diisi!';
+$_['error_customer_group_display']     = 'Anda harus menyertakan grup pelanggan default jika ingin menggunakan fitur ini!';
+$_['error_default']                    = 'Peringatan: Anda tidak dapat menghapus toko default Anda!';
+$_['error_order']                      = 'Peringatan: Toko ini tidak dapat dihapus karena sedang digunakan di %s pesanan!';
+$_['error_subscription']               = 'Peringatan: Toko ini tidak dapat dihapus karena sedang digunakan di %s langganan!';
+$_['error_image_thumb']                = 'Dimensi Ukuran Thumbnail Produk wajib diisi!';
+$_['error_image_popup']                = 'Dimensi Ukuran Popup Produk wajib diisi!';
+$_['error_image_product']              = 'Dimensi Ukuran Daftar Produk wajib diisi!';
+$_['error_image_category']             = 'Dimensi Ukuran Daftar Kategori wajib diisi!';
+$_['error_image_additional']           = 'Dimensi Ukuran Gambar Produk Tambahan wajib diisi!';
+$_['error_image_related']              = 'Dimensi Ukuran Gambar Produk Terkait wajib diisi!';
+$_['error_image_article']              = 'Dimensi Ukuran Gambar Artikel wajib diisi!';
+$_['error_image_topic']                = 'Dimensi Ukuran Gambar Topik wajib diisi!';
+$_['error_image_compare']              = 'Dimensi Ukuran Gambar Bandingkan wajib diisi!';
+$_['error_image_wishlist']             = 'Dimensi Ukuran Gambar Daftar Keinginan wajib diisi!';
+$_['error_image_cart']                 = 'Dimensi Ukuran Gambar Keranjang wajib diisi!';
+$_['error_image_location']             = 'Dimensi Ukuran Gambar Toko wajib diisi!';

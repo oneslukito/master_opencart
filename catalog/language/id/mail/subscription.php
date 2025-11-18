@@ -1,0 +1,33 @@
+<?php
+// Text
+$_['text_subject']               = '%s - Langganan %s';
+$_['text_greeting']              = 'Terima kasih atas minat Anda pada produk %s. Permintaan langganan Anda telah diterima dan akan diproses setelah pembayaran dikonfirmasi.';
+$_['text_link']                  = 'Untuk melihat langganan Anda, klik tautan di bawah ini:';
+$_['text_promotion']             = 'Sukses: Fitur promosi telah berhasil ditambahkan dengan langganan ini!';
+$_['text_subscription_duration'] = '%s setiap %d %s untuk %d pembayaran';
+$_['text_subscription_cancel']   = '%s setiap %d %s sampai dibatalkan';
+$_['text_subscription_detail']   = 'Detail Langganan';
+$_['text_instruction']           = 'Instruksi';
+$_['text_orders_id']             = 'ID Pesanan:';
+$_['text_date_added']            = 'Tanggal Ditambahkan:';
+$_['text_order_status']          = 'Status Pesanan:';
+$_['text_payment_method']        = 'Metode Pembayaran:';
+$_['text_payment_address']       = 'Alamat Pembayaran';
+$_['text_email']                 = 'E-mail:';
+$_['text_telephone']             = 'Telepon:';
+$_['text_ip']                    = 'Alamat IP:';
+$_['text_products']              = 'Produk';
+$_['text_product']               = 'Produk';
+$_['text_model']                 = 'Model';
+$_['text_quantity']              = 'Jumlah';
+$_['text_price']                 = 'Harga';
+$_['text_order_total']           = 'Total Pesanan';
+$_['text_total']                 = 'Total';
+$_['text_comment']               = 'Komentar untuk langganan Anda adalah:';
+$_['text_description']           = 'Deskripsi';
+$_['text_day']                   = 'hari';
+$_['text_week']                  = 'minggu';
+$_['text_semi_month']            = 'setengah bulan';
+$_['text_month']                 = 'bulan';
+$_['text_year']                  = 'tahun';
+$_['text_footer']                = 'Silakan balas email ini jika Anda memiliki pertanyaan.';

@@ -1,0 +1,136 @@
+<?php
+// Heading
+$_['heading_title']              = 'Pesanan';
+
+// Text
+$_['text_success']               = 'Sukses: Anda telah mengubah pesanan!';
+$_['text_list']                  = 'Daftar Pesanan';
+$_['text_add']                   = 'Tambah Pesanan';
+$_['text_edit']                  = 'Pesanan (#%s)';
+$_['text_filter']                = 'Filter';
+$_['text_store']                 = 'Toko';
+$_['text_date_added']            = 'Tanggal Ditambahkan';
+$_['text_customer']              = 'Pelanggan';
+$_['text_product_add']           = 'Tambah Produk';
+$_['text_model']                  = 'Model';
+$_['text_reward']                = 'Poin Hadiah';
+$_['text_points']                = 'Poin';
+$_['text_reward_add']            = 'Sukses: Poin hadiah telah ditambahkan!';
+$_['text_reward_remove']         = 'Sukses: Poin hadiah telah dihapus!';
+$_['text_affiliate']             = 'Afiliasi';
+$_['text_commission']            = 'Komisi';
+$_['text_commission_add']        = 'Sukses: Komisi telah ditambahkan!';
+$_['text_commission_remove']     = 'Sukses: Komisi telah dihapus!';
+$_['text_upload']                = 'File Anda berhasil diunggah!';
+$_['text_subscription']          = 'Langganan';
+$_['text_subscription_trial']    = '%s setiap %d %s untuk %d pembayaran kemudian ';
+$_['text_subscription_duration'] = '%s setiap %d %s untuk %d pembayaran';
+$_['text_subscription_cancel']   = '%s setiap %d %s sampai dibatalkan';
+$_['text_day']                   = 'hari';
+$_['text_week']                  = 'minggu';
+$_['text_semi_month']            = 'setengah bulan';
+$_['text_month']                 = 'bulan';
+$_['text_year']                  = 'tahun';
+$_['text_more']                  = 'Lebih..';
+$_['text_less']                  = 'Kurang..';
+$_['text_payment_address']       = 'Alamat Pembayaran';
+$_['text_payment_method']        = 'Metode Pembayaran';
+$_['text_payment']               = 'Silakan pilih metode pembayaran yang akan digunakan untuk pesanan ini.';
+$_['text_shipping_address']      = 'Alamat Pengiriman';
+$_['text_shipping_method']       = 'Metode Pengiriman';
+$_['text_shipping']              = 'Silakan pilih metode pengiriman yang akan digunakan untuk pesanan ini.';
+$_['text_comment']               = 'Komentar';
+$_['text_history']               = 'Riwayat';
+$_['text_history_add']           = 'Tambah Riwayat';
+$_['text_browser']               = 'Browser';
+$_['text_ip']                    = 'Alamat IP';
+$_['text_forwarded_ip']          = 'IP Diteruskan';
+$_['text_user_agent']            = 'User Agent';
+$_['text_accept_language']       = 'Bahasa Diterima';
+$_['text_order_id']              = 'ID Pesanan';
+$_['text_website']               = 'Website';
+$_['text_invoice']               = 'Faktur';
+$_['text_invoice_no']            = 'No. Faktur';
+$_['text_tbc']                   = 'TBC';
+$_['text_store_address']         = 'Alamat Toko';
+$_['text_store_telephone']       = 'Telepon Toko';
+$_['text_store_email']           = 'E-Mail Toko';
+$_['text_customer_email']        = 'E-Mail Pelanggan';
+$_['text_customer_telephone']    = 'Telepon Pelanggan';
+$_['text_missing']               = 'Pesanan Hilang';
+$_['text_default']               = 'Default';
+$_['text_picklist']              = 'Surat Jalan';
+$_['text_sku']                   = 'SKU';
+$_['text_upc']                   = 'UPC';
+$_['text_ean']                   = 'EAN';
+$_['text_jan']                   = 'JAN';
+$_['text_isbn']                  = 'ISBN';
+$_['text_mpn']                   = 'MPN';
+
+// Column
+$_['column_order_id']            = 'ID Pesanan';
+$_['column_customer']            = 'Pelanggan';
+$_['column_store']               = 'Toko';
+$_['column_status']              = 'Status';
+$_['column_date_added']          = 'Tanggal Ditambahkan';
+$_['column_date_modified']       = 'Tanggal Diubah';
+$_['column_total']               = 'Total';
+$_['column_product']             = 'Produk';
+$_['column_model']               = 'Model';
+$_['column_quantity']            = 'Jumlah';
+$_['column_price']               = 'Harga Satuan';
+$_['column_comment']             = 'Komentar';
+$_['column_notify']              = 'Pelanggan Diberi Tahu';
+$_['column_location']            = 'Lokasi';
+$_['column_reference']           = 'Referensi';
+$_['column_weight']              = 'Berat Produk';
+$_['column_action']              = 'Aksi';
+
+// Entry
+$_['entry_store']                = 'Toko';
+$_['entry_customer']             = 'Pelanggan';
+$_['entry_customer_group']       = 'Grup Pelanggan';
+$_['entry_firstname']            = 'Nama Depan';
+$_['entry_lastname']             = 'Nama Belakang';
+$_['entry_email']                = 'E-Mail';
+$_['entry_telephone']            = 'Telepon';
+$_['entry_address']              = 'Pilih Alamat';
+$_['entry_company']              = 'Perusahaan';
+$_['entry_address_1']            = 'Alamat 1';
+$_['entry_address_2']            = 'Alamat 2';
+$_['entry_city']                 = 'Kota';
+$_['entry_postcode']             = 'Kode Pos';
+$_['entry_country']              = 'Negara';
+$_['entry_zone']                 = 'Wilayah / Provinsi';
+$_['entry_product']              = 'Pilih Produk';
+$_['entry_option']               = 'Pilih Opsi';
+$_['entry_subscription']         = 'Pilih Langganan';
+$_['entry_quantity']             = 'Jumlah';
+$_['entry_order_status']         = 'Status Pesanan';
+$_['entry_notify']               = 'Beritahu Pelanggan';
+$_['entry_shipping_method']      = 'Metode Pengiriman';
+$_['entry_payment_method']       = 'Metode Pembayaran';
+$_['entry_override']             = 'Override';
+$_['entry_comment']              = 'Komentar';
+$_['entry_language']             = 'Bahasa';
+$_['entry_currency']             = 'Mata Uang';
+$_['entry_affiliate']            = 'Afiliasi';
+$_['entry_order_id']             = 'ID Pesanan';
+$_['entry_total']                = 'Total';
+$_['entry_date_from']            = 'Tanggal Dari';
+$_['entry_date_to']              = 'Tanggal Hingga';
+$_['entry_date_modified_from']   = 'Tanggal Diubah Dari';
+$_['entry_date_modified_to']     = 'Tanggal Diubah Hingga';
+
+// Help
+$_['help_override']              = 'Jika status pesanan pelanggan diblokir oleh ekstensi anti-penipuan, aktifkan override.';
+
+// Error
+$_['error_warning']              = 'Peringatan: Silakan periksa formulir dengan cermat untuk kesalahan!';
+$_['error_permission']           = 'Peringatan: Anda tidak memiliki izin untuk mengubah pesanan!';
+$_['error_invoice_no']           = 'Peringatan: No. Faktur sudah dibuat!';
+$_['error_order']                = 'Peringatan: Pesanan tidak ada!';
+$_['error_affiliate']            = 'Peringatan: Afiliasi tidak ada!';
+$_['error_reward_add']           = 'Peringatan: Poin hadiah untuk pesanan ini sudah ditambahkan!';
+$_['error_reward_guest']         = 'Peringatan: Tamu tidak dapat menggunakan poin hadiah!';
+$_['error_commission_add']       = 'Peringatan: Komisi afiliasi untuk pesanan ini sudah ditambahkan!';
